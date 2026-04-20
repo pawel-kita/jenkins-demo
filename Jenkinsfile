@@ -4,7 +4,7 @@ pipeline {
     stages {
         stage('Build') {
             steps {
-                echo 'Build OK'
+                echo 'Hello CI'
             }
         }
 
